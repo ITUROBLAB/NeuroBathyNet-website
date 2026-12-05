@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>NeuroBathyNet</title>
+<defs>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b7f86"/><stop offset="1" stop-color="#0c3a44"/></linearGradient>
+<clipPath id="badge"><rect width="64" height="64" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#badge)">
+<rect width="64" height="64" fill="url(#sea)"/>
+<path d="M32 17 L6 47.5 L58 47.5 Z" fill="#fff" fill-opacity=".17"/>
+<path d="M32 17 L8.5 46.5 M32 17 L20 47.6 M32 17 L32 46 M32 17 L44 45.4 M32 17 L55.5 46.6" stroke="#fff" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M0 47.5 C8 43.5 13 50 21 47.6 S34 42.4 41 45.6 S55 49.4 64 45 V64 H0 Z" fill="#e6d6a3"/>
+<path d="M0 47.5 C8 43.5 13 50 21 47.6 S34 42.4 41 45.6 S55 49.4 64 45" fill="none" stroke="#fff" stroke-width="1.8"/>
+<path d="M21.5 13 H42.5 L39.8 17 H24.2 Z" fill="#fff"/>
+<rect x="27.5" y="8.5" width="9" height="3.4" rx="1.2" fill="#fff"/>
+</g>
+</svg>

@@ -1,0 +1,413 @@
+{
+ "registration": [
+  {
+   "name": "wiggles_bank_batch_00033_00337",
+   "label": "Wiggles Bank \u00b7 film",
+   "survey": "Wiggles Bank",
+   "context": "Batch SLAM loop candidate, dead-reckoning initial guess (the loop closure in the film)",
+   "kind": "batch",
+   "errors": {
+    "initial": [
+     5.701,
+     0.018
+    ],
+    "gicp": [
+     6.221,
+     30.032
+    ],
+    "neurobathynet": [
+     0.386,
+     0.008
+    ]
+   },
+   "images": {
+    "initial": "media/compare/wiggles_bank_batch_00033_00337-initial.jpg",
+    "gicp": "media/compare/wiggles_bank_batch_00033_00337-gicp.jpg",
+    "neurobathynet": "media/compare/wiggles_bank_batch_00033_00337-neurobathynet.jpg",
+    "thumb": "media/compare/thumbs/wiggles_bank_batch_00033_00337.jpg"
+   },
+   "size": [
+    1600,
+    900
+   ],
+   "overlap": 0.411,
+   "source": {
+    "neurobathynet": "experiments/slam_registrations/wiggles_bank/registered_adapt.json (adaptive cell, prior-free graph measurement used as the loop factor)",
+    "gicp": "experiments/slam_registrations/wiggles_bank/registered.json (final pose; iterations are not logged for batch candidates)",
+    "runtime_ms": 103.5
+   },
+   "model": "adaptive cell \u00b7 prior-free graph measurement",
+   "submaps": "website-assets examples/*/submaps.npz",
+   "selection_rule": null
+  },
+  {
+   "name": "wiggles_bank_batch_00201_00308",
+   "label": "Wiggles Bank \u00b7 SLAM",
+   "survey": "Wiggles Bank",
+   "context": "Batch SLAM loop candidate, dead-reckoning initial guess",
+   "kind": "batch",
+   "errors": {
+    "initial": [
+     4.164,
+     0.188
+    ],
+    "gicp": [
+     5.91,
+     28.012
+    ],
+    "neurobathynet": [
+     0.19,
+     0.355
+    ]
+   },
+   "images": {
+    "initial": "media/compare/wiggles_bank_batch_00201_00308-initial.jpg",
+    "gicp": "media/compare/wiggles_bank_batch_00201_00308-gicp.jpg",
+    "neurobathynet": "media/compare/wiggles_bank_batch_00201_00308-neurobathynet.jpg",
+    "thumb": "media/compare/thumbs/wiggles_bank_batch_00201_00308.jpg"
+   },
+   "size": [
+    1600,
+    900
+   ],
+   "overlap": 0.505,
+   "source": {
+    "neurobathynet": "experiments/slam_registrations/wiggles_bank/registered_adapt.json",
+    "gicp": "experiments/slam_registrations/wiggles_bank/registered.json (final pose)",
+    "runtime_ms": 99.2
+   },
+   "model": "adaptive cell \u00b7 prior-free graph measurement",
+   "submaps": "reconstructed from website-assets soundings with the paper ping ranges (submaps.json), 0.2 m voxels",
+   "selection_rule": {
+    "nbn_t_m": 0.5,
+    "nbn_yaw_deg": 0.5,
+    "min_weight": 0.8,
+    "min_init_t_m": 3.0,
+    "gicp_fail_t_m": 3.0,
+    "gicp_fail_yaw_deg": 5.0,
+    "min_overlap": 0.3,
+    "min_separation_m": 100.0
+   }
+  },
+  {
+   "name": "wiggles_bank_batch_00003_00039",
+   "label": "Wiggles Bank \u00b7 SLAM",
+   "survey": "Wiggles Bank",
+   "context": "Batch SLAM loop candidate, dead-reckoning initial guess",
+   "kind": "batch",
+   "errors": {
+    "initial": [
+     4.252,
+     0.096
+    ],
+    "gicp": [
+     5.519,
+     3.24
+    ],
+    "neurobathynet": [
+     0.186,
+     0.044
+    ]
+   },
+   "images": {
+    "initial": "media/compare/wiggles_bank_batch_00003_00039-initial.jpg",
+    "gicp": "media/compare/wiggles_bank_batch_00003_00039-gicp.jpg",
+    "neurobathynet": "media/compare/wiggles_bank_batch_00003_00039-neurobathynet.jpg",
+    "thumb": "media/compare/thumbs/wiggles_bank_batch_00003_00039.jpg"
+   },
+   "size": [
+    1600,
+    900
+   ],
+   "overlap": 0.579,
+   "source": {
+    "neurobathynet": "experiments/slam_registrations/wiggles_bank/registered_adapt.json",
+    "gicp": "experiments/slam_registrations/wiggles_bank/registered.json (final pose)",
+    "runtime_ms": 104.8
+   },
+   "model": "adaptive cell \u00b7 prior-free graph measurement",
+   "submaps": "reconstructed from website-assets soundings with the paper ping ranges (submaps.json), 0.2 m voxels",
+   "selection_rule": {
+    "nbn_t_m": 0.5,
+    "nbn_yaw_deg": 0.5,
+    "min_weight": 0.8,
+    "min_init_t_m": 3.0,
+    "gicp_fail_t_m": 3.0,
+    "gicp_fail_yaw_deg": 5.0,
+    "min_overlap": 0.3,
+    "min_separation_m": 100.0
+   }
+  },
+  {
+   "name": "dutch_harbor_batch_00092_00227",
+   "label": "Dutch Harbor \u00b7 SLAM",
+   "survey": "Dutch Harbor",
+   "context": "Batch SLAM loop candidate, dead-reckoning initial guess",
+   "kind": "batch",
+   "errors": {
+    "initial": [
+     5.723,
+     0.313
+    ],
+    "gicp": [
+     10.748,
+     12.884
+    ],
+    "neurobathynet": [
+     0.43,
+     0.478
+    ]
+   },
+   "images": {
+    "initial": "media/compare/dutch_harbor_batch_00092_00227-initial.jpg",
+    "gicp": "media/compare/dutch_harbor_batch_00092_00227-gicp.jpg",
+    "neurobathynet": "media/compare/dutch_harbor_batch_00092_00227-neurobathynet.jpg",
+    "thumb": "media/compare/thumbs/dutch_harbor_batch_00092_00227.jpg"
+   },
+   "size": [
+    1600,
+    900
+   ],
+   "overlap": 0.467,
+   "source": {
+    "neurobathynet": "experiments/slam_registrations/dutch_harbor/registered_adapt.json",
+    "gicp": "experiments/slam_registrations/dutch_harbor/registered.json (final pose)",
+    "runtime_ms": 100.1
+   },
+   "model": "adaptive cell \u00b7 prior-free graph measurement",
+   "submaps": "reconstructed from website-assets soundings with the paper ping ranges (submaps.json), 0.2 m voxels",
+   "selection_rule": {
+    "nbn_t_m": 0.5,
+    "nbn_yaw_deg": 0.5,
+    "min_weight": 0.8,
+    "min_init_t_m": 3.0,
+    "gicp_fail_t_m": 3.0,
+    "gicp_fail_yaw_deg": 5.0,
+    "min_overlap": 0.3,
+    "min_separation_m": 100.0
+   }
+  },
+  {
+   "name": "dutch_harbor_batch_00142_00195",
+   "label": "Dutch Harbor \u00b7 SLAM",
+   "survey": "Dutch Harbor",
+   "context": "Batch SLAM loop candidate, dead-reckoning initial guess",
+   "kind": "batch",
+   "errors": {
+    "initial": [
+     3.243,
+     0.042
+    ],
+    "gicp": [
+     8.602,
+     2.847
+    ],
+    "neurobathynet": [
+     0.28,
+     0.089
+    ]
+   },
+   "images": {
+    "initial": "media/compare/dutch_harbor_batch_00142_00195-initial.jpg",
+    "gicp": "media/compare/dutch_harbor_batch_00142_00195-gicp.jpg",
+    "neurobathynet": "media/compare/dutch_harbor_batch_00142_00195-neurobathynet.jpg",
+    "thumb": "media/compare/thumbs/dutch_harbor_batch_00142_00195.jpg"
+   },
+   "size": [
+    1600,
+    900
+   ],
+   "overlap": 0.665,
+   "source": {
+    "neurobathynet": "experiments/slam_registrations/dutch_harbor/registered_adapt.json",
+    "gicp": "experiments/slam_registrations/dutch_harbor/registered.json (final pose)",
+    "runtime_ms": 101.7
+   },
+   "model": "adaptive cell \u00b7 prior-free graph measurement",
+   "submaps": "reconstructed from website-assets soundings with the paper ping ranges (submaps.json), 0.2 m voxels",
+   "selection_rule": {
+    "nbn_t_m": 0.5,
+    "nbn_yaw_deg": 0.5,
+    "min_weight": 0.8,
+    "min_init_t_m": 3.0,
+    "gicp_fail_t_m": 3.0,
+    "gicp_fail_yaw_deg": 5.0,
+    "min_overlap": 0.3,
+    "min_separation_m": 100.0
+   }
+  },
+  {
+   "name": "wiggles_bank_00044_00283",
+   "label": "Wiggles Bank \u00b7 test",
+   "survey": "Wiggles Bank",
+   "context": "Test pair, 6 m / 4\u00b0 initial-error level",
+   "kind": "example",
+   "errors": {
+    "initial": [
+     5.13,
+     0.445
+    ],
+    "gicp": [
+     0.628,
+     1.961
+    ],
+    "neurobathynet": [
+     0.025,
+     0.063
+    ]
+   },
+   "images": {
+    "initial": "media/compare/wiggles_bank_00044_00283-initial.jpg",
+    "gicp": "media/compare/wiggles_bank_00044_00283-gicp.jpg",
+    "neurobathynet": "media/compare/wiggles_bank_00044_00283-neurobathynet.jpg",
+    "thumb": "media/compare/thumbs/wiggles_bank_00044_00283.jpg"
+   },
+   "size": [
+    1600,
+    900
+   ],
+   "overlap": 0.392,
+   "source": {
+    "neurobathynet": "examples/wiggles_bank_success_00044_00283/pair.json neurobathynet_adaptive (adaptive cell)",
+    "gicp": "examples/wiggles_bank_success_00044_00283/gicp_iterations.csv (40 recorded iterations, paper setting, two stages)"
+   },
+   "model": "adaptive cell",
+   "submaps": "website-assets examples/*/submaps.npz",
+   "selection_rule": null
+  },
+  {
+   "name": "dutch_harbor_00151_00187",
+   "label": "Dutch Harbor \u00b7 test",
+   "survey": "Dutch Harbor",
+   "context": "Test pair of the manuscript matching figure, start 5 m / 0.5\u00b0 off",
+   "kind": "example",
+   "errors": {
+    "initial": [
+     5.271,
+     0.5
+    ],
+    "gicp": [
+     2.071,
+     2.271
+    ],
+    "neurobathynet": [
+     0.793,
+     0.45
+    ]
+   },
+   "images": {
+    "initial": "media/compare/dutch_harbor_00151_00187-initial.jpg",
+    "gicp": "media/compare/dutch_harbor_00151_00187-gicp.jpg",
+    "neurobathynet": "media/compare/dutch_harbor_00151_00187-neurobathynet.jpg",
+    "thumb": "media/compare/thumbs/dutch_harbor_00151_00187.jpg"
+   },
+   "size": [
+    1600,
+    900
+   ],
+   "overlap": 0.386,
+   "source": {
+    "neurobathynet": "examples/dutch_harbor_figure_00151_00187/pair.json neurobathynet_adaptive (adaptive cell)",
+    "gicp": "examples/dutch_harbor_figure_00151_00187/gicp_iterations.csv (40 recorded iterations, paper setting, two stages)"
+   },
+   "model": "adaptive cell",
+   "submaps": "website-assets examples/*/submaps.npz",
+   "selection_rule": null
+  },
+  {
+   "name": "north_river_00051_00066",
+   "label": "North River \u00b7 test",
+   "survey": "North River",
+   "context": "Test pair, 6 m / 4\u00b0 initial-error level",
+   "kind": "example",
+   "errors": {
+    "initial": [
+     3.371,
+     0.722
+    ],
+    "gicp": [
+     5.535,
+     14.56
+    ],
+    "neurobathynet": [
+     0.586,
+     0.669
+    ]
+   },
+   "images": {
+    "initial": "media/compare/north_river_00051_00066-initial.jpg",
+    "gicp": "media/compare/north_river_00051_00066-gicp.jpg",
+    "neurobathynet": "media/compare/north_river_00051_00066-neurobathynet.jpg",
+    "thumb": "media/compare/thumbs/north_river_00051_00066.jpg"
+   },
+   "size": [
+    1600,
+    900
+   ],
+   "overlap": 0.354,
+   "source": {
+    "neurobathynet": "examples/north_river_success_00051_00066/pair.json neurobathynet_adaptive (adaptive cell)",
+    "gicp": "examples/north_river_success_00051_00066/gicp_iterations.csv (40 recorded iterations, paper setting, two stages)"
+   },
+   "model": "adaptive cell",
+   "submaps": "website-assets examples/*/submaps.npz",
+   "selection_rule": null
+  }
+ ],
+ "slam": [
+  {
+   "site": "wiggles_bank",
+   "label": "Wiggles Bank",
+   "images": {
+    "dead_reckoning": "media/compare/wiggles_bank-dead_reckoning.jpg",
+    "neurobathynet": "media/compare/wiggles_bank-neurobathynet.jpg"
+   },
+   "size": [
+    1800,
+    1209
+   ],
+   "rmse_m": {
+    "dead_reckoning": 2.73,
+    "neurobathynet": 1.03
+   },
+   "map_stats": {
+    "dead_reckoning": {
+     "p90_cell_std_m": 0.429,
+     "share_over_0p3m": 0.2191
+    },
+    "neurobathynet": {
+     "p90_cell_std_m": 0.259,
+     "share_over_0p3m": 0.0669
+    }
+   },
+   "source": "website-assets maps/slam/wiggles_bank.npz and slam/wiggles_bank/keyframes.csv (*_fit_*)"
+  },
+  {
+   "site": "dutch_harbor",
+   "label": "Dutch Harbor",
+   "images": {
+    "dead_reckoning": "media/compare/dutch_harbor-dead_reckoning.jpg",
+    "neurobathynet": "media/compare/dutch_harbor-neurobathynet.jpg"
+   },
+   "size": [
+    1653,
+    1800
+   ],
+   "rmse_m": {
+    "dead_reckoning": 4.7,
+    "neurobathynet": 1.79
+   },
+   "map_stats": {
+    "dead_reckoning": {
+     "p90_cell_std_m": 0.222,
+     "share_over_0p3m": 0.0616
+    },
+    "neurobathynet": {
+     "p90_cell_std_m": 0.156,
+     "share_over_0p3m": 0.0325
+    }
+   },
+   "source": "website-assets maps/slam/dutch_harbor.npz and slam/dutch_harbor/keyframes.csv (*_fit_*)"
+  }
+ ]
+}
